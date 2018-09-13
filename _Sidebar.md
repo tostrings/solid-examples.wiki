@@ -1,2 +1,2 @@
 - LSP
-  -  LSP1
+  -  [LSP1](https://github.com/codless/solid-examples/wiki/Lsp1---PR_BR)
